@@ -1,0 +1,23 @@
+name: docufacile
+description: Local-first PDF tools for Android.
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  file_picker: ^8.1.7
+  path_provider: ^2.1.5
+  share_plus: ^10.1.4
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.3.4
+  cloud_functions: ^5.2.0
+  archive: ^3.6.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
