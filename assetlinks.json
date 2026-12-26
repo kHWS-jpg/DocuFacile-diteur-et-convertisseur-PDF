@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.unique_malabi_3d67a5.twa",
+        "sha256_cert_fingerprints": ["1E:35:B0:18:C7:C1:32:0F:03:F2:08:0E:17:10:D8:DA:CC:8E:25:D7:E9:3D:39:AA:29:14:CE:74:B6:31:56:E1"]
+      }
+    }]
